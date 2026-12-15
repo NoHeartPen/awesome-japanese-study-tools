@@ -73,6 +73,10 @@ Bibooks：双语有声书，原文和日语译文逐句对照，播放朗读时�
 
 JLPT Read：面向日语学习者的 JLPT N5–N1 分级阅读网站（同时提供 iOS/Android App），每篇故事提供两个难度级别，支持可选振假名、朗读音频、中英繁韩多语对照翻译、点词查义与理解测验，并附带免费的假名/汉字笔顺动画、振假名转换器和可打印 PDF 字帖。每日免费阅读 5 篇且无需注册即可体验，Pro 为可选订阅（$2.99/月）。故事正文由 AI 辅助起草并经人工编辑校对，音频为 AI 合成语音。
 
+[https://deeptranslate.ai/ja](https://deeptranslate.ai/ja)
+
+DeepTranslate：Chrome / Edge / Firefox 浏览器双语对照扩展与免安装在线工具箱——阅读日文新闻、Pixiv、轻小说和 YouTube 视频时在原文下方保留双语对照与实时双语字幕，内置纯浏览器本地解析的无 DRM 日文 EPUB 双语电子书工具和日漫 20 张批次 OCR；基础版免费（含 Google、Microsoft、GPT-6 Luna、BYOK 与本地 Ollama），高阶模型与大容量 PDF 为可选 Pro 订阅。
+
 ## 其他
 
 - [人民中国](http://www.peoplechina.com.cn/)
