@@ -44,6 +44,9 @@
 
 [影音漫画小说词汇挖矿指路](oshibuki-video-audio-manga-novel-mining-guide.md)：日剧、动漫、漫画、小说的词句挖掘经验分享。
 
+[赴日看演出与便利店取票实用日语全解](japan-live-concert-konbini-ticketing-japanese-guide.md)：从「先行抽選」「全角カタカナ」「親チケ/子チケ」到全家新款「マルチコピー機」的票务与机台实战日语整理。
+
+
 ## Galgame 学日语
 
 [如何优雅地啃日语生肉（Galgame）](https://oscarcx.com/japanese/jp-galgame-setup.html)：「个人认为，N3学完之后开始接触生肉会比较合适，此时大部分常用语法已经掌握，并且单词量最少有4000。如果你也到了N3水平，那么恭喜🎉，可以继续往下看了。」
