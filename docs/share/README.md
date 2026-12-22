@@ -46,6 +46,8 @@
 
 [赴日看演出与便利店取票实用日语全解](japan-live-concert-konbini-ticketing-japanese-guide.md)：从「先行抽選」「全角カタカナ」「親チケ/子チケ」到全家新款「マルチコピー機」的票务与机台实战日语整理。
 
+[赴日工作签证、JLPT 语言要求与入管官方日语术语实用指南](japan-work-visa-jlpt-official-terms-guide.md)：结合日本入管厅与法务省原文，梳理技人国（含 2026 年类别 3/4 语言证明）、高度人才积分、J-Skip/J-Find 与归化日语要点及高频官方行政术语对照。
+
 
 ## Galgame 学日语
 
