@@ -77,6 +77,10 @@ JLPT Read：面向日语学习者的 JLPT N5–N1 分级阅读网站（同时提
 
 DeepTranslate：Chrome / Edge / Firefox 浏览器双语对照扩展与免安装在线工具箱——阅读日文新闻、Pixiv、轻小说和 YouTube 视频时在原文下方保留双语对照与实时双语字幕，内置纯浏览器本地解析的无 DRM 日文 EPUB 双语电子书工具和日漫 20 张批次 OCR；基础版免费（含 Google、Microsoft、GPT-6 Luna、BYOK 与本地 Ollama），高阶模型与大容量 PDF 为可选 Pro 订阅。
 
+[https://kanapanel.com](https://kanapanel.com/)
+
+KanaPanel：为低视力读者和日语学习者制作的日文漫画阅读器。一次只显示一格，对白以大字号、分词假名写在画面下方，可分别开关汉字、罗马字和英文翻译，点词可听发音、查词义，生词可导出到 Anki。不附带漫画，需自备有权使用的图片或 PDF。文字由 AI 识别和翻译，可能有误。需用 Google 账号登录，限 18 岁以上；阅读免费，每个账号可免费转换一部，之后使用自己的 Gemini 密钥或购买次数包。代码开源（AGPL-3.0）。
+
 ## 其他
 
 - [人民中国](http://www.peoplechina.com.cn/)
