@@ -294,6 +294,9 @@ DuoText：日中对照的分级短篇故事，每段日语旁边附中文译文�
 - [Japanese Tea Label Quiz（日本茶包装汉字每日测验与标签解码器）](https://www.prefecturestea.com/japanese-tea-label-quiz)
   - 面向日语学习者与日本茶爱好者的每日 5 题真实茶叶包装汉字读解挑战，涵盖产地（宇治、知览、八女等）、茶种与品种（玉露、煎茶、碾茶、薮北等）、采摘季（一番茶、新茶）以及令和年号赏味期限；支持无剧透分享成绩与 10 题进阶挑战，并附有可检索的 [85 词日本茶标签汉字解码器](https://www.prefecturestea.com/japanese-tea-label-decoder)（英文界面）。免费、无需登录，在浏览器里直接游玩
 
+- [Wherele（听口音环游世界 5 站全球语言与方言听力地理猜谜）](https://wherele.com/?utm_source=awesome_japanese_study_tools)
+  - 免费、免登录的每日听音猜地网页游戏：通过 5 站环球之旅聆听覆盖全球 100+ 种语言与各地口音的真实发音（含日语口音与词汇听力辨识，并提供日语及简繁中等 10 种界面语言），在世界地图上猜出说话者来自哪里；另有面向课堂教学的 [教师页](https://wherele.com/for-teachers?utm_source=awesome_japanese_study_tools)，在浏览器中即可直接游玩
+
 ## 汉文
 
 - [Web 汉文大系](https://kanbun.info/index.html)
