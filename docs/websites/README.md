@@ -77,6 +77,10 @@ JLPT Read：面向日语学习者的 JLPT N5–N1 分级阅读网站（同时提
 
 DeepTranslate：Chrome / Edge / Firefox 浏览器双语对照扩展与免安装在线工具箱——阅读日文新闻、Pixiv、轻小说和 YouTube 视频时在原文下方保留双语对照与实时双语字幕，内置纯浏览器本地解析的无 DRM 日文 EPUB 双语电子书工具和日漫 20 张批次 OCR；基础版免费（含 Google、Microsoft、GPT-6 Luna、BYOK 与本地 Ollama），高阶模型与大容量 PDF 为可选 Pro 订阅。
 
+[https://duotext.io/zh/parallel-texts/english-japanese/](https://duotext.io/zh/parallel-texts/english-japanese/)
+
+DuoText：日中对照的分级短篇故事，每段日语旁边附中文译文，按 CEFR 标注难度（从零基础到 C1），点击单词可查看它在句中的意思，部分故事配有朗读音频。日中对照共 560 多篇，其中 360 多篇免费、无需注册即可在线阅读；其余故事需要订阅（$5.99/月起）。也可以上传自己的无 DRM 电子书（EPUB、PDF 等）生成双语对照版，可免费预览，超出免费额度后付费。译文用于辅助阅读，不是文学翻译。
+
 ## 其他
 
 - [人民中国](http://www.peoplechina.com.cn/)
