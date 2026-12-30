@@ -15,3 +15,7 @@
 ## 浏览器扩展
 
 [墨译 Inkline Translate](https://translate.inklinelabs.com/zh/dual-subtitles)：电脑上 Chrome、Edge、Firefox 的浏览器扩展。在支持的视频网站打开播放器字幕后，会在原字幕上方多显示一行译文，可以同时看原文和译文；也能翻译网页，译文显示在每段下方并保留原文。
+
+## 假名练习
+
+[Kanaren](https://kanaren.app/zh/)：免费、无广告、免注册的平假名与片假名网页练习工具（支持离线 PWA，进度保存在本地并支持 JSON 导出导入）。输入罗马字或在手机上六选一作答，采用莱特纳间隔重复，答错的假名会更常出现；覆盖清音、浊音/半浊音、拗音与扩展片假名，自动交替明朝体和黑体，附带支持点击发音和 PDF 打印的[五十音图](https://kanaren.app/zh/hiragana/)以及[易混假名（シ/ツ、ソ/ン）](https://kanaren.app/zh/similar/)与[浊音/半浊音](https://kanaren.app/zh/dakuten/)专项练习。
