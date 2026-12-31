@@ -294,6 +294,8 @@ DuoText：日中对照的分级短篇故事，每段日语旁边附中文译文�
 - [Japanese Tea Label Quiz（日本茶包装汉字每日测验与标签解码器）](https://www.prefecturestea.com/japanese-tea-label-quiz)
   - 面向日语学习者与日本茶爱好者的每日 5 题真实茶叶包装汉字读解挑战，涵盖产地（宇治、知览、八女等）、茶种与品种（玉露、煎茶、碾茶、薮北等）、采摘季（一番茶、新茶）以及令和年号赏味期限；支持无剧透分享成绩与 10 题进阶挑战，并附有可检索的 [85 词日本茶标签汉字解码器](https://www.prefecturestea.com/japanese-tea-label-decoder)（英文界面）。免费、无需登录，在浏览器里直接游玩
 
+- [FlashcardMaker 日语闪卡工具](https://flashcardmaker.me/tools/japanese-flashcard-maker)：支持假名、汉字、音频与间隔重复的网页端日语闪卡生成器，可导出 Anki `.apkg` 格式（免注册首份 PDF 最多 15 张免费；更多卡片/功能需付费）。
+
 ## 汉文
 
 - [Web 汉文大系](https://kanbun.info/index.html)
