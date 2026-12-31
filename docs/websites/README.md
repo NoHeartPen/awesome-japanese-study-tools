@@ -77,6 +77,14 @@ JLPT Read：面向日语学习者的 JLPT N5–N1 分级阅读网站（同时提
 
 DeepTranslate：Chrome / Edge / Firefox 浏览器双语对照扩展与免安装在线工具箱——阅读日文新闻、Pixiv、轻小说和 YouTube 视频时在原文下方保留双语对照与实时双语字幕，内置纯浏览器本地解析的无 DRM 日文 EPUB 双语电子书工具和日漫 20 张批次 OCR；基础版免费（含 Google、Microsoft、GPT-6 Luna、BYOK 与本地 Ollama），高阶模型与大容量 PDF 为可选 Pro 订阅。
 
+[https://kanapanel.com](https://kanapanel.com/)
+
+KanaPanel：为低视力读者和日语学习者制作的日文漫画阅读器。一次只显示一格，对白以大字号、分词假名写在画面下方，可分别开关汉字、罗马字和英文翻译，点词可听发音、查词义，生词可导出到 Anki。不附带漫画，需自备有权使用的图片或 PDF。文字由 AI 识别和翻译，可能有误。需用 Google 账号登录，限 18 岁以上；阅读免费，每个账号可免费转换一部，之后使用自己的 Gemini 密钥或购买次数包。代码开源（AGPL-3.0）。
+
+[https://duotext.io/zh/parallel-texts/english-japanese/](https://duotext.io/zh/parallel-texts/english-japanese/)
+
+DuoText：日中对照的分级短篇故事，每段日语旁边附中文译文，按 CEFR 标注难度（从零基础到 C1），点击单词可查看它在句中的意思，部分故事配有朗读音频。日中对照共 560 多篇，其中 360 多篇免费、无需注册即可在线阅读；其余故事需要订阅（$5.99/月起）。也可以上传自己的无 DRM 电子书（EPUB、PDF 等）生成双语对照版，可免费预览，超出免费额度后付费。译文用于辅助阅读，不是文学翻译。
+
 ## 其他
 
 - [人民中国](http://www.peoplechina.com.cn/)
@@ -289,6 +297,8 @@ DeepTranslate：Chrome / Edge / Firefox 浏览器双语对照扩展与免安装�
   - 粘贴日语文章，数出字数（含/不含空格和换行）、全角和半角字数、UTF-8 和 Shift_JIS 字节数，并换算成 400 字原稿用纸张数；可设字数上限，实时显示还剩多少字。另有日语指南讲解读书感想文、小论文、志望理由书、ES 和 X、Instagram 等平台的字数限制，附官方出处。免费、无需注册，文字不上传
 - [Typing Studio 多语盲打练习（日语罗马音/假名键盘与可打印指法表）](https://peterkuo.github.io/typing-studio/learn-japanese-keyboard/)
   - 免费开源的浏览器盲打练习工具（MIT），支持日语罗马音 / JIS 假名及注音、韩语、俄语、德语等 17 种语言键盘。练习时实时显示屏幕键盘与双手指法提示，附带 17 种语言可打印 SVG 指法海报与可下载单文件离线版，无需注册、零广告、完全在本地浏览器运行
+- [Japanese Tea Label Quiz（日本茶包装汉字每日测验与标签解码器）](https://www.prefecturestea.com/japanese-tea-label-quiz)
+  - 面向日语学习者与日本茶爱好者的每日 5 题真实茶叶包装汉字读解挑战，涵盖产地（宇治、知览、八女等）、茶种与品种（玉露、煎茶、碾茶、薮北等）、采摘季（一番茶、新茶）以及令和年号赏味期限；支持无剧透分享成绩与 10 题进阶挑战，并附有可检索的 [85 词日本茶标签汉字解码器](https://www.prefecturestea.com/japanese-tea-label-decoder)（英文界面）。免费、无需登录，在浏览器里直接游玩
 
 ## 汉文
 
