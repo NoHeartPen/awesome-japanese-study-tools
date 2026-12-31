@@ -48,6 +48,8 @@
 
 [赴日工作签证、JLPT 语言要求与入管官方日语术语实用指南](japan-work-visa-jlpt-official-terms-guide.md)：结合日本入管厅与法务省原文，梳理技人国（含 2026 年类别 3/4 语言证明）、高度人才积分、J-Skip/J-Find 与归化日语要点及高频官方行政术语对照。
 
+[赴日机场入境、打车点菜与免税实战日语实用指南](japan-airport-immigration-taxi-dining-japanese-guide.md)：涵盖 Visit Japan Web 入境海关、机场交通打车、餐厅过敏点菜与免税 DCC 避坑的高频日语实战表达与紧急求助信息。
+
 
 ## Galgame 学日语
 
