@@ -19,3 +19,5 @@
 ## 假名练习
 
 [Kanaren](https://kanaren.app/zh/)：免费、无广告、免注册的平假名与片假名网页练习工具（支持离线 PWA，进度保存在本地并支持 JSON 导出导入）。输入罗马字或在手机上六选一作答，采用莱特纳间隔重复，答错的假名会更常出现；覆盖清音、浊音/半浊音、拗音与扩展片假名，自动交替明朝体和黑体，附带支持点击发音和 PDF 打印的[五十音图](https://kanaren.app/zh/hiragana/)以及[易混假名（シ/ツ、ソ/ン）](https://kanaren.app/zh/similar/)与[浊音/半浊音](https://kanaren.app/zh/dakuten/)专项练习。
+
+[LetsFlash 假名朗读练习](https://letsflash.org/decks/hiragana/)：免费网页卡片工具，特点是**用嘴作答而不是打字**——屏幕显示一个假名，你把读音念出来，浏览器听写后与答案比对，并显示它实际听到的内容，便于区分「自己念错」和「机器听错」。适合想把假名和声音直接挂钩、而不是靠视觉记忆的初学者。需要注意覆盖范围很窄：[平假名](https://letsflash.org/decks/hiragana/)和[片假名](https://letsflash.org/decks/katakana/)各只有 20 张卡，仅含清音的前四行（あ～そ 一带，外加 た行几个、ぬ、ほ），**不含浊音、半浊音、拗音与扩展片假名，也不是完整的五十音图**；另有一副 [JLPT N5 单词卡](https://letsflash.org/decks/jlpt-n5-vocabulary/)（28 张），但那副是用英文问词义、单词以罗马字书写，并不要求用日语作答。语音识别使用浏览器自带的 Web Speech API，且语种设为英语，所以它比对的是罗马字的英语式读法而非日语语音，Chrome 下明显好于 Safari，需要麦克风和安静环境。第一副卡片从第一张到最后一张完全免费且无需注册，从第二副开始需要注册。
